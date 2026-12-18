@@ -1,0 +1,12 @@
+{
+  "use_atlas": true,
+  "ball_speed": 6,
+  "turn_seconds_hint": 1.5,
+  "score_field": "score",
+  "exit_field": null,
+  "limit_field": "totalTurns",
+  "reserve_mib": 512,
+  "session_mib": 4096,
+  "max_plan_ms": 240,
+  "watchdog_seconds": 25
+}
