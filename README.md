@@ -2,7 +2,7 @@
 
 **Автономная многоагентная система принятия решений в динамической среде**
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![PyQt5](https://img.shields.io/badge/GUI-PyQt5-41CD52) ![SQLite](https://img.shields.io/badge/Storage-SQLite-003B57?logo=sqlite) ![Tests](https://img.shields.io/badge/Tests-75-2EA44F)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![PyQt5](https://img.shields.io/badge/GUI-PyQt5-41CD52) ![SQLite](https://img.shields.io/badge/Storage-SQLite-003B57?logo=sqlite) 
 
 Командный проект, разработанный для хакатона [DatsEscape 2026](https://gamethon.datsteam.dev/datsescape). Система автономно управляет группой игровых агентов в лабиринте с частичной наблюдаемостью, динамическими угрозами и ограниченным временем на принятие решений.
 
